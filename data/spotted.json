@@ -1,5 +1,25 @@
 [
   {
+    "id": "spot-ambank--visa-business-agreement",
+    "bankId": "ambank",
+    "title": "10 December 2026 Revision of the AmBank (M) Berhad MasterCard and VISA Business Agreement",
+    "published": null,
+    "effective": null,
+    "kind": "terms",
+    "severity": "watch",
+    "scope": "bank",
+    "cardIds": [
+      "amb-vi",
+      "amb-vi-i"
+    ],
+    "summary": "Spotted on AmBank announcements on 2026-12-14. The weekly check only captured the title and link. Open the source before you rely on it.",
+    "changes": [],
+    "sourceLabel": "AmBank announcements",
+    "sourceUrl": "https://www.ambank.com.my/announcements/2026/revision-of-the-ambank-(m)-berhad-mastercard-and-visa-business-agreement",
+    "sourceKind": "bank",
+    "spotted": "2026-12-14"
+  },
+  {
     "id": "spot-ambank-a-infinite-credit-card-i",
     "bankId": "ambank",
     "title": "9 October 2026 Revision of the AmBank SIGNATURE Priority Banking Visa Infinite Credit Card-i",

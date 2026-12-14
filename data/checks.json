@@ -1,10 +1,10 @@
 {
-  "checkedOn": "2026-12-07",
-  "added": 0,
+  "checkedOn": "2026-12-14",
+  "added": 1,
   "banks": [
     {
       "bankId": "maybank",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": false,
       "status": 0,
       "links": 0,
@@ -13,7 +13,7 @@
     },
     {
       "bankId": "cimb",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 136,
@@ -22,7 +22,7 @@
     },
     {
       "bankId": "hlb",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 21,
@@ -31,7 +31,7 @@
     },
     {
       "bankId": "ocbc",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": false,
       "status": 404,
       "links": 10,
@@ -40,25 +40,25 @@
     },
     {
       "bankId": "ambank",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
-      "links": 116,
-      "added": 0,
+      "links": 119,
+      "added": 1,
       "error": ""
     },
     {
       "bankId": "hsbc",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
-      "links": 446,
+      "links": 447,
       "added": 0,
       "error": ""
     },
     {
       "bankId": "alliance",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 31,
@@ -67,7 +67,7 @@
     },
     {
       "bankId": "affin",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 0,
@@ -76,16 +76,16 @@
     },
     {
       "bankId": "aeon",
-      "checkedOn": "2026-12-07",
-      "ok": true,
-      "status": 200,
-      "links": 66,
+      "checkedOn": "2026-12-14",
+      "ok": false,
+      "status": 403,
+      "links": 0,
       "added": 0,
       "error": ""
     },
     {
       "bankId": "public",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 106,
@@ -94,25 +94,25 @@
     },
     {
       "bankId": "rhb",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
-      "links": 928,
+      "links": 927,
       "added": 0,
       "error": ""
     },
     {
       "bankId": "uob",
-      "checkedOn": "2026-12-07",
-      "ok": true,
-      "status": 200,
-      "links": 121,
+      "checkedOn": "2026-12-14",
+      "ok": false,
+      "status": 0,
+      "links": 0,
       "added": 0,
-      "error": ""
+      "error": "TypeError"
     },
     {
       "bankId": "sc",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 423,
@@ -121,25 +121,25 @@
     },
     {
       "bankId": "hsbc-my",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
-      "links": 483,
+      "links": 484,
       "added": 0,
       "error": ""
     },
     {
       "bankId": "bankislam",
-      "checkedOn": "2026-12-07",
-      "ok": false,
-      "status": 403,
-      "links": 0,
+      "checkedOn": "2026-12-14",
+      "ok": true,
+      "status": 200,
+      "links": 89,
       "added": 0,
       "error": ""
     },
     {
       "bankId": "muamalat",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 299,
@@ -148,7 +148,7 @@
     },
     {
       "bankId": "bankrakyat",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 0,
@@ -157,7 +157,7 @@
     },
     {
       "bankId": "bsn",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-14",
       "ok": true,
       "status": 200,
       "links": 26,
@@ -166,10 +166,10 @@
     },
     {
       "bankId": "icbc",
-      "checkedOn": "2026-12-07",
-      "ok": true,
-      "status": 200,
-      "links": 14,
+      "checkedOn": "2026-12-14",
+      "ok": false,
+      "status": 403,
+      "links": 0,
       "added": 0,
       "error": ""
     }
